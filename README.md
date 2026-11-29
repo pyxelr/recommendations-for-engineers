@@ -366,6 +366,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list thing.
 - [Image Search Options](https://chrome.google.com/webstore/detail/image-search-options/kljmejbpilkadikecejccebmccagifhl/) ← set of highly customizable reverse image search context menu options
 - [Language Learning with Netflix](https://languagelearningwithnetflix.com/) ← display subtitles in both languages while watching Netflix
 - [LanguageTool](https://languagetool.org/) ← check your writing in more than 20 languages (great alternative to Grammarly)
+- [Lilotab](https://chromewebstore.google.com/detail/lilotab/jhdobndbhplpfcaaebplenpkdakdcamb) ← keyboard tab finder for Chrome: hold a shortcut to browse tabs by window, or tap it to return to your last used tab
 - [Modern for Wikipedia](https://chrome.google.com/webstore/detail/modern-for-wikipedia/emdkdnnopdnajipoapepbeeiemahbjcn) ← redesigned user interface for Wikipedia
 - [Nimbus Capture](https://nimbusweb.me/screenshot.php) ← advanced screenshot tool for Google Chrome
 - [OneTab](https://www.one-tab.com/) ← save up to 95% memory by moving all open tabs into a single one in Google Chrome
