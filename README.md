@@ -744,6 +744,7 @@ As there are many, I highly encourage you to check my custom feeds:
 ### simulations
 
 - [AI Explorables](https://pair.withgoogle.com/explorables/) ← big ideas in machine learning, simply explained by Google
+- [Bridge Stress Test](https://antgames.ai/play/bridge-stress-test/) ← free 3D structural railway bridge physics & train load-test puzzle game in the browser (55 levels, custom editor, and daily level)
 - [Explained Visually](http://setosa.io/ev/) ← interactive visualisations
 - [Explorable Explanations](https://explorabl.es/all/) ← hub for learning through interactive online games. Make sure to check out more from [Nicky Case!](https://ncase.me/)
 - [Explorable Physics](https://landgreen.github.io/physics/index.html) ← course notes for algebra-based physics with explorable explanations
