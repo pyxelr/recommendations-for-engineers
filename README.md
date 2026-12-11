@@ -646,8 +646,8 @@ As there are many, I highly encourage you to check my custom feeds:
 ### edit
 
 - [Photopea](https://www.photopea.com/) ← Photoshop in the browser
+- [Pixelcut](https://www.pixelcut.ai/background-remover) ← automatically remove background from an image
 - [Pixlr X](https://pixlr.com/x/) ← online image editor
-- [remove.bg](https://www.remove.bg/) ← automatically remove background from an image
 - [Unscreen](https://www.unscreen.com/) ← automatically remove background from a video
 
 ### icons
