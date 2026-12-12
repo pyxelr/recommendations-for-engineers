@@ -1027,6 +1027,7 @@ As there are many, I highly encourage you to check my custom feeds:
 
 - [ADSR](https://www.adsrsounds.com/courses/) ← learn Serum, Reaktor, Massive, etc.
 - [Beatboxing for kids](https://beatboxingforkids.fun/) ← teach your kids beatboxing using everyday words
+- [Ivories](https://ivories.music/) ← piano note-reading practice for iPhone and iPad; levels 1–4 and C4–C5 practice are free, with an optional one-time purchase for levels 5–10 and C2–C6
 - [Learn music with Ableton](https://learningmusic.ableton.com/index.html) ← interactively in your browser
   - [Learning Synths](https://learningsynths.ableton.com/get-started)
 - [Melodics](https://melodics.com/) ← interactive desktop software
