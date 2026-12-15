@@ -1302,6 +1302,7 @@ As there are many, I highly encourage you to check my custom feeds:
 
 - [All Tools Verse](https://alltoolsverse.com/) ← 1,000+ free browser tools, including 97 developer utilities for formatting, encoding, conversion, files, text, and more
 - [Animatize](https://animatize.com/) ← Drag a character with your mouse to create an animation
+- [BestJSON](https://bestjson.com/) ← free browser-local JSON formatting, validation, repair preview and comparison; no account required
 - [Can I use ...](https://caniuse.com/) ← up-to-date browser support tables for support of front-end web technologies
 - [CSS Stats](https://cssstats.com/) ← analytics and visualizations for your stylesheets
 - [Dead link checker](https://www.deadlinkchecker.com/) ← broken link checker
