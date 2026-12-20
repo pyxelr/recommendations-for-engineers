@@ -676,6 +676,7 @@ As there are many, I highly encourage you to check my custom feeds:
 > All the mentioned sites are mostly free of clickbait and offer the triumph of form over content.
 
 - [Ars Technica](https://arstechnica.com/)
+- [CSN CyberSecurity News](https://www.youtube.com/@CyberSecurityNewsNetwork/live) ← live 24/7 cybersecurity news stream on YouTube (outages, breaches, CVEs)
 - [dobreprogramy](https://www.dobreprogramy.pl/) (🇵🇱) ← one of the most popular Polish sites
 - [Hacker News](https://news.ycombinator.com/) ← my top resource with high-quality content and discussions. Check out [my dark theme](https://github.com/pyxelr/hacker-news-bluish-gray) to save your eyes
 - [Slashdot](https://slashdot.org/)
