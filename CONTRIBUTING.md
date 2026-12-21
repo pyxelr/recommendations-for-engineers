@@ -16,6 +16,12 @@ This is my personal, curated list. Entries are tools and resources I use or woul
 - Keep the description short and factual, with no marketing wording.
 - One tool per pull request.
 
+## How to submit
+
+Open a pull request, not an issue. The pull request description comes with a short template: choose whether it is a fix or a new tool, then fill in the checklist and the affiliation section. Submissions that skip it may be closed without review. Tool suggestions filed as issues will be closed.
+
+Pull requests are reviewed in the order they arrive, with no promised timeline.
+
 ## Fixes
 
 Dead links, typos and wrong descriptions are always welcome. No discussion needed.
