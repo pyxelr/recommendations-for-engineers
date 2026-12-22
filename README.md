@@ -773,7 +773,7 @@ As there are many, I highly encourage you to check my custom feeds:
 - [broot](https://github.com/Canop/broot) ← new way to see and navigate directory trees
 - [CommandLineFu](https://www.commandlinefu.com/commands/browse) ← share & browse Linux CLI one-liners
 - [crontab guru](https://crontab.guru/) ← quick and simple editor for cron schedule expressions
-- [eza](https://github.com/eza-community/eza) ← modern replacement for `ls`
+- [eza](https://github.com/eza-community/eza) ← modern replacement for `ls` (you can find my settings [here](https://github.com/pyxelr/my-terminal))
 - [explainshell](https://explainshell.com/) ← match CLI arguments to their help text
 - [fd](https://github.com/sharkdp/fd) ← better alternative to `find`
 - [fzf](https://github.com/junegunn/fzf) ← CLI fuzzy finder
@@ -783,17 +783,17 @@ As there are many, I highly encourage you to check my custom feeds:
   - [A list of new(ish) command line tools](https://jvns.ca/blog/2022/04/12/a-list-of-new-ish--command-line-tools/) ← by Julia Evans
 - [Neofetch](https://github.com/dylanaraps/neofetch) ← CLI tool to display information about your OS in an aesthetic way
 - [nushell](https://github.com/nushell/nushell) ← new type of shell
-- [Oh My Zsh](https://ohmyz.sh/) ← framework for managing your Zsh configuration
+- [Oh My Zsh](https://ohmyz.sh/) ← framework for managing your Zsh configuration (you can find my settings [here](https://github.com/pyxelr/my-terminal))
 - [Online Bash Shell](https://www.onlinegdb.com/online_bash_shell) ← online Bash editor
 - [Outrun](https://github.com/Overv/outrun) ← execute a local command using the processing power of another Linux machine
 - [ShellCheck](https://www.shellcheck.net/) ← find bugs in your shell scripts
-- [Starship](https://github.com/starship/starship) ← prompt for any shell ([customize it](https://starship.rs/config/#configuration), e.g. to disable the package module)
+- [Starship](https://github.com/starship/starship) ← prompt for any shell ([customize it](https://starship.rs/config/#configuration), e.g. to disable the package module; you can find my settings [here](https://github.com/pyxelr/my-terminal))
 - [tealdeer](https://github.com/dbrgn/tealdeer) ← very fast implementation of tldr in Rust
 - [tree](http://mama.indstate.edu/users/ice/tree/) ← display directories as trees (with optional color/HTML output)
 - [zoxide](https://github.com/ajeetdsouza/zoxide) ← smarter `cd` that jumps to your most-used directories
 - [zsh](https://www.zsh.org/) ← shell designed for interactive use, although it is also a powerful scripting language
-- [zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions) ← fish-like autosuggestions for Zsh
-- [zsh-syntax-highlighting](https://github.com/zsh-users/zsh-syntax-highlighting) ← Fish-shell-like syntax highlighting for Zsh
+- [zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions) ← fish-like autosuggestions for Zsh (you can find my settings [here](https://github.com/pyxelr/my-terminal))
+- [zsh-syntax-highlighting](https://github.com/zsh-users/zsh-syntax-highlighting) ← Fish-shell-like syntax highlighting for Zsh (you can find my settings [here](https://github.com/pyxelr/my-terminal))
 
 #### devops/mlops
 
@@ -902,6 +902,7 @@ As there are many, I highly encourage you to check my custom feeds:
 - [Presentify](https://presentifyapp.com/) ← screen annotator and cursor highlighter for presentations
 - [QSpace Pro](https://qspace.awehunt.com/en-us/index.html) ← more advanced Finder
 - [Raycast](https://www.raycast.com/) ← alternative to Alfred (you can find my settings [here](https://pawelcislo.com/knowledge/software/raycast/))
+- [Rex](https://superlogical.com/rex) ← modern terminal and multiplexer, handy for running several coding agents side by side (you can find my settings [here](https://github.com/pyxelr/my-terminal))
 - [Sloth](https://github.com/sveinbjornt/Sloth) ← show all open files, directories, sockets, pipes and devices in use by all running processes
 - [SoundSource](https://rogueamoeba.com/soundsource/) ← advanced audio controls
 - [System Color Picker](https://apps.apple.com/pl/app/system-color-picker/id1545870783?mt=12) ← built-in color picker
