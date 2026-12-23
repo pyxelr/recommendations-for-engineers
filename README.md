@@ -454,6 +454,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list thing.
 - [Hybrid Analysis](https://hybrid-analysis.com/) ← analyse malware for free in the browser
 - [I know what you download](https://iknowwhatyoudownload.com/en/peer/) ← torrent downloads and distributions for chosen IP
 - [IP Info](https://ip.voidsec.com/) ← check if your VPN leaks information
+- [Phishing Email Checker](https://secure-os.org/phishing-email-checker/) ← paste a suspicious email with its headers and get a risk score (SPF/DKIM/DMARC failures, sender mismatch, look-alike link domains), runs entirely in the browser
 - [Pi-Hole](https://pi-hole.net/) ← adblock for the whole network (requires: router + raspberry pi)
 - [PrivacyTools](https://www.privacytools.io/) ← set of services, tools, and knowledge to protect your privacy
   - [PRISM Break](https://prism-break.org/) ← set of privacy tools (categorised by operating systems)
