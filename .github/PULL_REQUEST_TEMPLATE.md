@@ -7,12 +7,12 @@
 
 - [ ] I use this tool myself
 - [ ] I searched the list and nothing similar is already there
-- [ ] I am not affiliated with this tool, or I describe the affiliation below
+- [ ] I am not affiliated with this tool
 
 ## Why do you recommend it?
 
 <!-- A sentence or two. -->
 
-## Affiliation (if any)
+## Alternatives
 
-<!-- Author, employee, sponsored, affiliate link. Leave empty if none. -->
+<!-- Other tools you know that do the same job, and why this one is better. Write "none" if you know of none. -->
