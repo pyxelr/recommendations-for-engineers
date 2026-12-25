@@ -1674,6 +1674,7 @@ As there are many, I highly encourage you to check my custom feeds:
 - [Follow Friday](https://followfriday.io/) ← interesting people to follow, categorised by topics like AI, design or programming
   - [list of accounts I'm following](https://twitter.com/pawel_cislo/following) ← all the people that influence my writing on [pawelcislo.com](https://pawelcislo.com/)
 - [Future Timeline](https://www.futuretimeline.net/) ← timeline of future predictions
+- [Health Vietnam](https://healthvietnam.com/) ← free browser-private hub with 60 clinical calculators, 52 health quizzes, public Methodology Centers, 5 Agent Skills (SKILL.md), and a zero-auth Remote MCP across 15 languages (educational reference only, Zero-PHI)
 - [How much free time do you have?](https://erikrood.com/Posts/free_time_calc.html) ← specify values and get the result
 - [Internet Archive](https://archive.org/web/) ← Wayback Machine with a digital library of Internet sites
 - [My Pinterest account](https://pinterest.com/pyxelrr/) ← aggregation of the most practical infographics that I stumbled upon
